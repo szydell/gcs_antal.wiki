@@ -45,9 +45,9 @@ GCS Antal is in early development, but the core authentication functionality is 
 
 For detailed information about the project, please visit the dedicated documentation pages:
 
-- [Configuration Guide](link-to-configuration-page) - Setting up and configuring GCS Antal
-- [Testing Documentation](link-to-testing-page) - Running tests and validation
-- [Contribution Guidelines](link-to-contributing-page) - How to contribute to the project
+- [Configuration Guide](https://github.com/szydell/gcs_antal/wiki/Configuration-Guide) - Setting up and configuring GCS Antal
+- [Testing Documentation](https://github.com/szydell/gcs_antal/wiki/Testing-Documentation) - Running tests and validation
+- [Contribution Guidelines](https://github.com/szydell/gcs_antal/wiki/Contribution-Guidelines) - How to contribute to the project
 
 ## License
 
